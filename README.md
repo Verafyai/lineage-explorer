@@ -28,13 +28,20 @@ whatever your family has: scans, photos, certificates, letters, books, notes or 
 Open Claude Code and paste this:
 
 ```text
-Fork https://github.com/Verafyai/lineage-explorer to my GitHub account and clone my
-fork to ~/lineage-explorer. Read its README and CLAUDE.md, start the console with
-`python3 serve.py`, and open http://localhost:8787 in my browser. Then walk me
-through Step 1, one screen at a time.
+Set up Lineage Explorer on my machine and open it. Run these, starting the
+server in the background:
+
+cd ~
+git clone https://github.com/Verafyai/lineage-explorer
+cd lineage-explorer
+python3 serve.py
+
+Then open http://localhost:8787 in my browser, read README.md and CLAUDE.md,
+and walk me through Step 1, one screen at a time. (If I'd rather have my own
+copy to change, fork the repo to my GitHub account first and clone my fork.)
 ```
 
-Claude forks this repo, sets it up, starts the console and opens it in your browser. Everything after that happens
+Claude clones this repo, starts the console and opens it in your browser. Everything after that happens
 in the browser, one step at a time.
 
 <details>
