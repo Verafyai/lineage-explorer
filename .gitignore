@@ -1,0 +1,9 @@
+data/*
+!data/.gitkeep
+config.json
+prompts/custom.json
+.DS_Store
+__pycache__/
+*.token
+credentials*.json
+.vercel/
