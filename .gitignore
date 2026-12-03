@@ -7,3 +7,4 @@ __pycache__/
 *.token
 credentials*.json
 .vercel/
+.claude/settings.local.json
