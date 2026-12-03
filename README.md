@@ -12,14 +12,31 @@ sort: scans, photos, certificates, letters, books, notes or family-tree exports.
 
 ## Start
 
+You need [Claude Code](https://claude.com/claude-code), Python 3, and a folder (or Google Drive folder) of whatever your
+family has. Open Claude Code and paste this:
+
+```text
+Fork https://github.com/Verafyai/lineage-explorer to my GitHub account and clone my
+fork to ~/lineage-explorer. Read its README and CLAUDE.md, start the console with
+`python3 serve.py`, and open http://localhost:8787 in my browser. Then walk me
+through Step 1, one screen at a time.
+```
+
+Or by hand:
+
 ```bash
 git clone https://github.com/Verafyai/lineage-explorer.git
 cd lineage-explorer
-claude                      # open Claude Code here
-python3 serve.py            # in another terminal (or ask Claude to run it)
+python3 serve.py            # opens http://localhost:8787
+claude                      # in another terminal: paste each step's prompt here
 ```
 
-Open <http://localhost:8787>. It needs nothing beyond Python 3 and runs only on your machine.
+It needs nothing beyond Python 3 and runs only on your machine until you choose to deploy (Step 9).
+
+The pages the setup walks you through: [create a Google Cloud project](https://console.cloud.google.com/projectcreate),
+[turn on the Drive API](https://console.cloud.google.com/apis/library/drive.googleapis.com),
+[the OAuth consent screen](https://console.cloud.google.com/apis/credentials/consent),
+[credentials](https://console.cloud.google.com/apis/credentials), and for Step 9 [Vercel](https://vercel.com/signup).
 
 ## The nine steps
 
@@ -53,4 +70,4 @@ living people private.
 Click any prompt to copy it, or press **Edit** to change it in place; **+ Add your own prompt** pastes in a giga prompt of your own. Your edits are saved locally in `prompts/custom.json` (gitignored); **Reset to original** undoes them. The built-in steps live in [prompts/prompts.json](prompts/prompts.json): each has a `prompt`, `inputs` (the boxes on the page,
 filled into `{{placeholders}}`), `outputs` (the files it creates) and optional `followups`. Edit it and reload.
 
-Part of [Lineage](https://lineage.rexstjohn.com).
+Part of [Lineage](https://github.com/rexsaurus/Lineage) ([see it live](https://lineage.rexstjohn.com)). Walkthrough: [Setting Up Your Personal Lineage Instance](https://rexstjohn.com/writing/setting-up-your-personal-lineage-instance).
