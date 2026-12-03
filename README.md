@@ -70,7 +70,9 @@ build, where to put it, and which rules to follow.
 2. **Paste.** Paste it into Claude Code, in this folder, and let it work.
 3. **Tick.** Tick the step when Claude is done.
 
-The files a step creates are listed under it and become links as they appear. The **Relatives**, **Sources** and
+The files a step creates are listed under it and become links as they appear. **My Lineage ↗**, in the top bar,
+opens your family's Lineage site, hosted on your own computer at `http://localhost:8787/site/`, in its own tab, as soon
+as Step 9 has built it. The **Relatives**, **Sources** and
 **Photos** tabs show everything found so far.
 
 Behind the steps are **skills**: standing instructions for one job each (transcribe an interview, write a Familypedia
